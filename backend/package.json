@@ -1,0 +1,13 @@
+{
+  "name": "global-connect-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Global Connect backend microservices",
+  "scripts": {
+    "dev": "concurrently -k -n gateway,auth,profile,job,connect,admin,storage,ats \"npm run dev --prefix api-gateway\" \"npm run dev --prefix auth-service\" \"npm run dev --prefix profile-service\" \"npm run dev --prefix job-service\" \"npm run dev --prefix connect-service\" \"npm run dev --prefix admin-service\" \"npm run dev --prefix storage-service\" \"npm run dev --prefix ats-service\"",
+    "install:all": "npm install && npm install --prefix api-gateway && npm install --prefix auth-service && npm install --prefix profile-service && npm install --prefix job-service && npm install --prefix connect-service && npm install --prefix admin-service && npm install --prefix storage-service && npm install --prefix ats-service"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

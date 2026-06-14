@@ -1,0 +1,10 @@
+{
+  "api-gateway": { "host": "localhost", "port": 5000 },
+  "auth-service": { "host": "localhost", "port": 3001 },
+  "profile-service": { "host": "localhost", "port": 3002 },
+  "job-service": { "host": "localhost", "port": 3003 },
+  "connect-service": { "host": "localhost", "port": 3004 },
+  "admin-service": { "host": "localhost", "port": 3008 },
+  "storage-service": { "host": "localhost", "port": 3009 },
+  "ats-service": { "host": "localhost", "port": 3010 }
+}
